@@ -1,0 +1,3 @@
+*.pt !text !filter !merge !diff
+*.pth !text !filter !merge !diff
+*.npz !text !filter !merge !diff
