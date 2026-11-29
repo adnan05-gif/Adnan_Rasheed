@@ -1,0 +1,10 @@
+{
+    "task_name": "Review Length Classification",
+    "class_mapping": {
+        "0": "Short (1-30 words)",
+        "1": "Medium (31-100 words)",
+        "2": "Long (more than 100 words)"
+    },
+    "source_column": "token_count",
+    "source_description": "Number of words in the cleaned review text before fixed-length encoding and truncation."
+}

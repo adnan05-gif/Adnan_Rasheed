@@ -1,0 +1,3 @@
+model,checkpoint_epoch,test_loss,test_perplexity,test_explanation_tokens
+rag,5,1.7229261373160918,5.600893492891777,182739
+no_retrieval,5,1.6513695184829562,5.214115767579351,182739

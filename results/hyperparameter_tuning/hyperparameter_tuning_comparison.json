@@ -1,0 +1,80 @@
+[
+  {
+    "name": "T5_smaller_batch",
+    "learning_rate": 0.0003,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "batch_size": 16,
+    "best_epoch": 5,
+    "best_validation_loss": 1.2557474419910206,
+    "best_validation_perplexity": 3.5104612601466627,
+    "total_training_time_seconds": 181.5317779620018,
+    "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T5_smaller_batch_best.pt",
+    "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T5_smaller_batch_latest.pt"
+  },
+  {
+    "name": "T2_higher_lr",
+    "learning_rate": 0.0005,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "best_epoch": 5,
+    "best_validation_loss": 1.6592990105957497,
+    "best_validation_perplexity": 5.255625415145642,
+    "total_training_time_seconds": 172.81852024699947,
+    "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T2_higher_lr_best.pt",
+    "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T2_higher_lr_latest.pt"
+  },
+  {
+    "name": "Existing_baseline",
+    "learning_rate": 0.0003,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "best_epoch": 5,
+    "best_validation_loss": 1.7575375046091777,
+    "best_validation_perplexity": 5.798141902624583,
+    "total_training_time_seconds": 173.5942509174347,
+    "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/best_rag_decoder.pt",
+    "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/rag_decoder_latest_checkpoint.pt"
+  },
+  {
+    "name": "T4_one_layer",
+    "learning_rate": 0.0003,
+    "num_layers": 1,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "best_epoch": 5,
+    "best_validation_loss": 1.825414532905917,
+    "best_validation_perplexity": 6.205366814759078,
+    "total_training_time_seconds": 104.17450476600243,
+    "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T4_one_layer_best.pt",
+    "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T4_one_layer_latest.pt"
+  },
+  {
+    "name": "T3_higher_dropout",
+    "learning_rate": 0.0003,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "batch_size": 32,
+    "best_epoch": 5,
+    "best_validation_loss": 1.9817407678880519,
+    "best_validation_perplexity": 7.255361899685023,
+    "total_training_time_seconds": 173.0941672880017,
+    "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T3_higher_dropout_best.pt",
+    "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T3_higher_dropout_latest.pt"
+  },
+  {
+    "name": "T1_lower_lr",
+    "learning_rate": 0.0001,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "best_epoch": 5,
+    "best_validation_loss": 2.080581926349053,
+    "best_validation_perplexity": 8.009128281240468,
+    "total_training_time_seconds": 173.38971973900152,
+    "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T1_lower_lr_best.pt",
+    "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T1_lower_lr_latest.pt"
+  }
+]

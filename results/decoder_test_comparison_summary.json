@@ -1,0 +1,7 @@
+{
+    "rag_test_perplexity": 5.600893492891777,
+    "no_retrieval_test_perplexity": 5.214115767579351,
+    "rag_minus_no_retrieval_perplexity": 0.3867777253124265,
+    "interpretation": "No-retrieval has lower test perplexity than full RAG.",
+    "evaluation": "Held-out test set; explanation tokens and EOS only"
+}

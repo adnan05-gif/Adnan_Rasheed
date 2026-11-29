@@ -1,0 +1,18 @@
+{
+  "name": "T7_attention_heads_8",
+  "learning_rate": 0.0003,
+  "embedding_dim": 128,
+  "num_heads": 8,
+  "num_layers": 2,
+  "feedforward_dim": 512,
+  "dropout": 0.1,
+  "batch_size": 32,
+  "max_sequence_length": 640,
+  "parameter_count": 2533819,
+  "best_epoch": 5,
+  "best_validation_loss": 1.7633501407328462,
+  "best_validation_perplexity": 5.83194253190963,
+  "total_training_time_seconds": 263.7173452269981,
+  "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T7_attention_heads_8_best.pt",
+  "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T7_attention_heads_8_latest.pt"
+}

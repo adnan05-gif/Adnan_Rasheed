@@ -1,0 +1,48 @@
+{
+    "checkpoint": "/kaggle/working/NLP-Assignment3/models/best_encoder_experience.pt",
+    "checkpoint_epoch": 10,
+    "device": "cuda",
+    "batch_size": 64,
+    "prediction_order": "Original dataset row order",
+    "splits": {
+        "train": {
+            "samples": 25200,
+            "sentiment_distribution": {
+                "Positive": 17300,
+                "Negative": 5083,
+                "Neutral": 2817
+            },
+            "experience_distribution": {
+                "High": 11075,
+                "Medium": 10857,
+                "Low": 3268
+            }
+        },
+        "validation": {
+            "samples": 5400,
+            "sentiment_distribution": {
+                "Positive": 3747,
+                "Negative": 1068,
+                "Neutral": 585
+            },
+            "experience_distribution": {
+                "High": 2379,
+                "Medium": 2334,
+                "Low": 687
+            }
+        },
+        "test": {
+            "samples": 5400,
+            "sentiment_distribution": {
+                "Positive": 3768,
+                "Negative": 1032,
+                "Neutral": 600
+            },
+            "experience_distribution": {
+                "High": 2415,
+                "Medium": 2277,
+                "Low": 708
+            }
+        }
+    }
+}

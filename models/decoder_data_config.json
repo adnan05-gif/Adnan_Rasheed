@@ -1,0 +1,14 @@
+{
+    "vocab_size": 15931,
+    "pad_token_id": 0,
+    "unk_token_id": 1,
+    "bos_token_id": 2,
+    "eos_token_id": 3,
+    "max_sequence_length": 640,
+    "max_prompt_length": 575,
+    "max_target_length": 63,
+    "review_token_budget": 170,
+    "retrieved_token_budget": 350,
+    "tokenizer": "Same custom regex tokenizer used in Phase 2",
+    "vocabulary_source": "Training split only"
+}

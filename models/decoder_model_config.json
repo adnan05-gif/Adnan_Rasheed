@@ -1,0 +1,11 @@
+{
+    "vocab_size": 15931,
+    "max_sequence_length": 640,
+    "embedding_dim": 128,
+    "num_heads": 4,
+    "num_layers": 2,
+    "feedforward_dim": 512,
+    "dropout": 0.1,
+    "pad_token_id": 0,
+    "tie_embeddings": true
+}

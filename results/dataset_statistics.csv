@@ -1,0 +1,10 @@
+split,category,samples,average_rating
+Train,Arts,8400,4.136
+Train,Jewelry,8400,4.19
+Train,Watches,8400,4.139
+Validation,Arts,1800,4.136
+Validation,Jewelry,1800,4.191
+Validation,Watches,1800,4.139
+Test,Arts,1800,4.135
+Test,Jewelry,1800,4.19
+Test,Watches,1800,4.138

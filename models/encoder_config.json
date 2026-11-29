@@ -1,0 +1,12 @@
+{
+    "vocab_size": 15931,
+    "max_length": 128,
+    "embedding_dim": 128,
+    "num_heads": 4,
+    "num_layers": 2,
+    "feedforward_dim": 512,
+    "dropout": 0.1,
+    "num_sentiment_classes": 3,
+    "num_length_classes": 3,
+    "pad_token_id": 0
+}

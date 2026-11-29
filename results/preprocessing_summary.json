@@ -1,0 +1,38 @@
+{
+  "train": {
+    "samples": 25200,
+    "average_original_tokens": 80.06,
+    "truncated_reviews": 3927,
+    "truncation_percentage": 15.58,
+    "unknown_tokens": 14027,
+    "unknown_token_percentage": 0.7,
+    "encoded_shape": [
+      25200,
+      128
+    ]
+  },
+  "validation": {
+    "samples": 5400,
+    "average_original_tokens": 81.91,
+    "truncated_reviews": 872,
+    "truncation_percentage": 16.15,
+    "unknown_tokens": 4980,
+    "unknown_token_percentage": 1.13,
+    "encoded_shape": [
+      5400,
+      128
+    ]
+  },
+  "test": {
+    "samples": 5400,
+    "average_original_tokens": 80.01,
+    "truncated_reviews": 814,
+    "truncation_percentage": 15.07,
+    "unknown_tokens": 4868,
+    "unknown_token_percentage": 1.13,
+    "encoded_shape": [
+      5400,
+      128
+    ]
+  }
+}

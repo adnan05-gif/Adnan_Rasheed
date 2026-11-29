@@ -1,0 +1,18 @@
+{
+  "name": "T6_hidden_dim_256",
+  "learning_rate": 0.0003,
+  "embedding_dim": 256,
+  "num_heads": 4,
+  "num_layers": 2,
+  "feedforward_dim": 1024,
+  "dropout": 0.1,
+  "batch_size": 32,
+  "max_sequence_length": 640,
+  "parameter_count": 5838139,
+  "best_epoch": 5,
+  "best_validation_loss": 0.8633561924784051,
+  "best_validation_perplexity": 2.3711052401074135,
+  "total_training_time_seconds": 231.29329777000203,
+  "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T6_hidden_dim_256_best.pt",
+  "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T6_hidden_dim_256_latest.pt"
+}

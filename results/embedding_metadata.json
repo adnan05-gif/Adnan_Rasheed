@@ -1,0 +1,12 @@
+{
+    "model_checkpoint": "best_encoder_experience.pt",
+    "embedding_dimension": 128,
+    "best_epoch": 10,
+    "training_only_experience_threshold": 5.882352828979492,
+    "embedding_files": {
+        "train": "/kaggle/working/NLP-Assignment3/results/train_embeddings.npz",
+        "validation": "/kaggle/working/NLP-Assignment3/results/validation_embeddings.npz",
+        "test": "/kaggle/working/NLP-Assignment3/results/test_embeddings.npz"
+    },
+    "ordering": "Original dataset order; shuffle=False"
+}

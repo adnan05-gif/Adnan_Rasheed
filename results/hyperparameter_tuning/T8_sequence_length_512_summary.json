@@ -1,0 +1,18 @@
+{
+  "name": "T8_sequence_length_512",
+  "learning_rate": 0.0003,
+  "embedding_dim": 128,
+  "num_heads": 4,
+  "num_layers": 2,
+  "feedforward_dim": 512,
+  "dropout": 0.1,
+  "batch_size": 32,
+  "max_sequence_length": 512,
+  "parameter_count": 2517435,
+  "best_epoch": 5,
+  "best_validation_loss": 1.7598166964620685,
+  "best_validation_perplexity": 5.811372051707715,
+  "total_training_time_seconds": 172.9082307059998,
+  "best_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T8_sequence_length_512_best.pt",
+  "latest_checkpoint": "/kaggle/working/NLP-Assignment3/models/hyperparameter_tuning/T8_sequence_length_512_latest.pt"
+}

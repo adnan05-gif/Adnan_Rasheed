@@ -1,0 +1,7 @@
+mode,split,examples,mean_prompt_tokens,max_prompt_tokens,mean_target_tokens,truncated_targets,file
+rag,train,25200,218.34,392,32.96,8,/kaggle/working/NLP-Assignment3/results/decoder_rag_train_encoded.npz
+no_retrieval,train,25200,97.71,198,32.96,8,/kaggle/working/NLP-Assignment3/results/decoder_no_retrieval_train_encoded.npz
+rag,validation,5400,219.6,354,33.09,3,/kaggle/working/NLP-Assignment3/results/decoder_rag_validation_encoded.npz
+no_retrieval,validation,5400,98.78,198,33.09,3,/kaggle/working/NLP-Assignment3/results/decoder_no_retrieval_validation_encoded.npz
+rag,test,5400,217.62,349,32.84,1,/kaggle/working/NLP-Assignment3/results/decoder_rag_test_encoded.npz
+no_retrieval,test,5400,96.99,198,32.84,1,/kaggle/working/NLP-Assignment3/results/decoder_no_retrieval_test_encoded.npz

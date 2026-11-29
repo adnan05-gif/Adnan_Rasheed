@@ -1,0 +1,27 @@
+{
+    "task_name": "Personal-Experience Expression Classification",
+    "num_classes": 3,
+    "class_mapping": {
+        "Low": 0,
+        "Medium": 1,
+        "High": 2
+    },
+    "pronoun_lexicon": [
+        "i",
+        "me",
+        "mine",
+        "my",
+        "our",
+        "ours",
+        "us",
+        "we"
+    ],
+    "density_formula": "first_person_pronoun_count / alphabetic_word_count * 100",
+    "threshold_method": "Median of positive-density training reviews only",
+    "training_median_threshold": 5.882352828979492,
+    "class_rules": {
+        "Low": "pronoun density == 0",
+        "Medium": "0 < density <= 5.882352828979492",
+        "High": "density > 5.882352828979492"
+    }
+}

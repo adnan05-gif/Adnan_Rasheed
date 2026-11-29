@@ -1,0 +1,23 @@
+{
+  "max_sequence_length": 128,
+  "max_vocab_size": 30000,
+  "minimum_word_frequency": 2,
+  "special_tokens": {
+    "PAD": 0,
+    "UNK": 1,
+    "BOS": 2,
+    "EOS": 3
+  },
+  "category_to_id": {
+    "Arts": 0,
+    "Jewelry": 1,
+    "Watches": 2
+  },
+  "sentiment_mapping": {
+    "Negative (1-2 stars)": 0,
+    "Neutral (3 stars)": 1,
+    "Positive (4-5 stars)": 2
+  },
+  "vocabulary_size": 15931,
+  "seed": 42
+}
